@@ -10,217 +10,267 @@ body{background:#1a0500;color:#fff;overflow-x:hidden}
 /* SCROLLING BAR */
 .marquee{
   position:sticky;
-    top:0;
-      z-index:99;
-        background:linear-gradient(90deg,#ffd54f,#ffb300,#ffd54f);
-          color:#4e1000;
-            overflow:hidden;
-              white-space:nowrap;
-                padding:11px 0;
-                  font-weight:900;
-                    font-size:15px;
-                      box-shadow:0 4px 15px rgba(255,179,0,.5);
-                        border-bottom:3px solid #f4511e;
-                        }
-                        .marquee-track{
-                          display:inline-block;
-                            animation:scrollBar 22s linear infinite;
-                            }
-                            .marquee:hover .marquee-track,
-                            .marquee:active .marquee-track{
-                              animation-play-state:paused; /* hold to read */
-                              }
-                              .marquee span{margin:0 18px}
-                              .marquee i{color:#d84315;font-style:normal}
-                              @keyframes scrollBar{
-                                from{transform:translateX(0)}
-                                  to{transform:translateX(-50%)}
-                                  }
+  top:0;
+  z-index:99;
+  background:linear-gradient(90deg,#ffd54f,#ffb300,#ffd54f);
+  color:#4e1000;
+  overflow:hidden;
+  white-space:nowrap;
+  padding:11px 0;
+  font-weight:900;
+  font-size:15px;
+  box-shadow:0 4px 15px rgba(255,179,0,.5);
+  border-bottom:3px solid #f4511e;
+}
+.marquee-track{
+  display:inline-block;
+  animation:scrollBar 22s linear infinite;
+}
+.marquee:hover .marquee-track,
+.marquee:active .marquee-track{
+  animation-play-state:paused; /* hold to read */
+}
+.marquee span{margin:0 18px}
+.marquee i{color:#d84315;font-style:normal}
+@keyframes scrollBar{
+  from{transform:translateX(0)}
+  to{transform:translateX(-50%)}
+}
 
-                                  #fireworks{position:fixed;inset:0;pointer-events:none;z-index:1}
-                                  section{position:relative;z-index:2;padding:28px 16px;text-align:center}
-                                  .logo{width:74px;height:74px;object-fit:contain;background:#fff;border-radius:14px;padding:6px;animation:float 3s ease-in-out infinite}
-                                  @keyframes float{50%{transform:translateY(-10px) rotateY(18deg)}}
-                                  .newyear{font-family:'Great Vibes',cursive;font-size:52px;color:#ffd54f;text-shadow:0 0 25px #ff9800}
-                                  .year{font-size:72px;font-weight:900;line-height:1;background:linear-gradient(90deg,#fff,#ffd54f,#ff5722,#fff);background-size:200%;-webkit-background-clip:text;color:transparent;animation:shine 3s linear infinite}
-                                  @keyframes shine{to{background-position:200%}}
-                                  .year2{font-size:36px;font-weight:900;line-height:1;background:linear-gradient(90deg,#fff,#ffd54f,#ff5722,#fff);background-size:200%;-webkit-background-clip:text;color:transparent;animation:shine 3s linear infinite}
-                                  @keyframes shine{to{background-position:200%}}
-                                  .presents{letter-spacing:2px;font-size:13px;margin-top:18px}
-                                  .presents b{color:#ffb300}
+#fireworks{position:fixed;inset:0;pointer-events:none;z-index:1}
+section{position:relative;z-index:2;padding:28px 16px;text-align:center}
+.logo{width:74px;height:74px;object-fit:contain;background:#fff;border-radius:14px;padding:6px;animation:float 3s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px) rotateY(18deg)}}
+.newyear{font-family:'Great Vibes',cursive;font-size:52px;color:#ffd54f;text-shadow:0 0 25px #ff9800}
+.year{font-size:72px;font-weight:900;line-height:1;background:linear-gradient(90deg,#fff,#ffd54f,#ff5722,#fff);background-size:200%;-webkit-background-clip:text;color:transparent;animation:shine 3s linear infinite}
+@keyframes shine{to{background-position:200%}}
+.year2{font-size:36px;font-weight:900;line-height:1;background:linear-gradient(90deg,#fff,#ffd54f,#ff5722,#fff);background-size:200%;-webkit-background-clip:text;color:transparent;animation:shine 3s linear infinite}
+@keyframes shine{to{background-position:200%}}
+.presents{letter-spacing:2px;font-size:13px;margin-top:18px}
+.presents b{color:#ffb300}
 
-                                  /* POSTER RECREATED IN CODE */
-                                  .poster{max-width:520px;margin:18px auto;border-radius:28px;padding:34px 18px 22px;overflow:hidden;position:relative;transform-style:preserve-3d;transition:transform .2s;
-                                  background:radial-gradient(circle at 50% 35%,#fff59d 0,#ffb300 28%,#f4511e 58%,#7b1000 100%);box-shadow:0 30px 60px rgba(255,87,34,.45)}
-                                  .poster:before{content:"🥁";position:absolute;left:-8px;top:70px;font-size:74px;transform:rotate(-18deg)}
-                                  .poster:after{content:"🎸";position:absolute;right:8px;top:74px;font-size:58px;transform:rotate(14deg)}
-                                  .eurakilo{font-size:clamp(52px,14vw,86px);font-weight:900;letter-spacing:-2px;line-height:.95;text-shadow:0 6px 0 rgba(0,0,0,.18);transform:translateZ(45px)}
-                                  .eurakilo span{color:#fff7ae}
-                                  .wave{font-size:34px;line-height:.6}
-                                  .launch{font-family:'Great Vibes',cursive;font-size:44px;color:#fff;text-shadow:2px 2px 0 #d84315;transform:translateZ(35px)}
-                                  .group{width:100%;height:260px;object-fit:cover;object-position:center 68%;border:6px solid #fff;border-radius:18px;margin-top:18px;transform:translateZ(28px)}
-                                  .details{display:flex;gap:10px;margin-top:16px}
-                                  .details div{flex:1;padding:13px 6px;border-radius:14px;font-weight:800;font-size:14px}
-                                  .date{background:#111}.venue{background:linear-gradient(90deg,#f44336,#ffb300)}
-                                  .countdown{display:flex;justify-content:center;gap:8px;margin-top:16px}
-                                  .countdown div{background:rgba(255,255,255,.14);backdrop-filter:blur(8px);padding:10px;border-radius:12px;min-width:64px}
-                                  .countdown b{font-size:22px;display:block}
+/* POSTER RECREATED IN CODE */
+.poster{max-width:520px;margin:18px auto;border-radius:28px;padding:34px 18px 22px;overflow:hidden;position:relative;transform-style:preserve-3d;transition:transform .2s;
+background:radial-gradient(circle at 50% 35%,#fff59d 0,#ffb300 28%,#f4511e 58%,#7b1000 100%);box-shadow:0 30px 60px rgba(255,87,34,.45)}
+.poster:before{content:"🥁";position:absolute;left:-8px;top:70px;font-size:74px;transform:rotate(-18deg)}
+.poster:after{content:"🎸";position:absolute;right:8px;top:74px;font-size:58px;transform:rotate(14deg)}
+.eurakilo{font-size:clamp(52px,14vw,86px);font-weight:900;letter-spacing:-2px;line-height:.95;text-shadow:0 6px 0 rgba(0,0,0,.18);transform:translateZ(45px)}
+.eurakilo span{color:#fff7ae}
+.wave{font-size:34px;line-height:.6}
+.launch{font-family:'Great Vibes',cursive;font-size:44px;color:#fff;text-shadow:2px 2px 0 #d84315;transform:translateZ(35px)}
+.group{width:100%;height:260px;object-fit:cover;object-position:center 68%;border:6px solid #fff;border-radius:18px;margin-top:18px;transform:translateZ(28px)}
+.details{display:flex;gap:10px;margin-top:16px}
+.details div{flex:1;padding:13px 6px;border-radius:14px;font-weight:800;font-size:14px}
+.date{background:#111}.venue{background:linear-gradient(90deg,#f44336,#ffb300)}
+.countdown{display:flex;justify-content:center;gap:8px;margin-top:16px}
+.countdown div{background:rgba(255,255,255,.14);backdrop-filter:blur(8px);padding:10px;border-radius:12px;min-width:64px}
+.countdown b{font-size:22px;display:block}
 
-                                  /* 3D MERCHANDISE CAROUSEL */
-                                  h2{font-size:30px;margin-bottom:6px} h2 span{color:#ffb300}
-                                  .sub{color:#ffccbc;margin-bottom:18px}
-                                  .scene{height:390px;perspective:1100px;overflow:hidden}
-                                  .carousel{width:210px;height:300px;margin:28px auto;position:relative;transform-style:preserve-3d;animation:spin 22s linear infinite}
-                                  .scene:active .carousel{animation-play-state:paused}
-                                  @keyframes spin{to{transform:rotateY(360deg)}}
-                                  .card{position:absolute;inset:0;background:#fff;color:#222;border-radius:20px;overflow:hidden;box-shadow:0 18px 35px rgba(0,0,0,.4);backface-visibility:hidden}
-                                  .card img{width:100%;height:245px;object-fit:contain;background:#fff}
-                                  .card p{font-weight:800;padding:10px}.card small{color:#f4511e;font-weight:800}
-                                  .card:nth-child(1){transform:rotateY(0deg) translateZ(300px)}
-                                  .card:nth-child(2){transform:rotateY(60deg) translateZ(300px)}
-                                  .card:nth-child(3){transform:rotateY(120deg) translateZ(300px)}
-                                  .card:nth-child(4){transform:rotateY(180deg) translateZ(300px)}
-                                  .card:nth-child(5){transform:rotateY(240deg) translateZ(300px)}
-                                  .card:nth-child(6){transform:rotateY(300deg) translateZ(300px)}
-                                  @media(max-width:520px){.card{transform-origin:center}
-                                  .card:nth-child(1){transform:rotateY(0deg) translateZ(215px)}.card:nth-child(2){transform:rotateY(60deg) translateZ(215px)}
-                                  .card:nth-child(3){transform:rotateY(120deg) translateZ(215px)}.card:nth-child(4){transform:rotateY(180deg) translateZ(215px)}
-                                  .card:nth-child(5){transform:rotateY(240deg) translateZ(215px)}.card:nth-child(6){transform:rotateY(300deg) translateZ(215px)}}
+/* 3D MERCHANDISE CAROUSEL */
+h2{font-size:30px;margin-bottom:6px} h2 span{color:#ffb300}
+.sub{color:#ffccbc;margin-bottom:18px}
+.scene{height:390px;perspective:1100px;overflow:hidden}
+.carousel{width:210px;height:300px;margin:28px auto;position:relative;transform-style:preserve-3d;animation:spin 22s linear infinite}
+.scene:active .carousel{animation-play-state:paused}
+@keyframes spin{to{transform:rotateY(360deg)}}
+.card{position:absolute;inset:0;background:#fff;color:#222;border-radius:20px;overflow:hidden;box-shadow:0 18px 35px rgba(0,0,0,.4);backface-visibility:hidden}
+.card img{width:100%;height:245px;object-fit:contain;background:#fff}
+.card p{font-weight:800;padding:10px}.card small{color:#f4511e;font-weight:800}
+.card:nth-child(1){transform:rotateY(0deg) translateZ(300px)}
+.card:nth-child(2){transform:rotateY(60deg) translateZ(300px)}
+.card:nth-child(3){transform:rotateY(120deg) translateZ(300px)}
+.card:nth-child(4){transform:rotateY(180deg) translateZ(300px)}
+.card:nth-child(5){transform:rotateY(240deg) translateZ(300px)}
+.card:nth-child(6){transform:rotateY(300deg) translateZ(300px)}
+@media(max-width:520px){.card{transform-origin:center}
+.card:nth-child(1){transform:rotateY(0deg) translateZ(215px)}.card:nth-child(2){transform:rotateY(60deg) translateZ(215px)}
+.card:nth-child(3){transform:rotateY(120deg) translateZ(215px)}.card:nth-child(4){transform:rotateY(180deg) translateZ(215px)}
+.card:nth-child(5){transform:rotateY(240deg) translateZ(215px)}.card:nth-child(6){transform:rotateY(300deg) translateZ(215px)}}
 
-                                  /* GRID */
-                                  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;max-width:900px;margin:auto}
-                                  .item{background:#fff;color:#222;border-radius:18px;overflow:hidden;transition:.3s}
-                                  .item:hover{transform:translateY(-8px) rotateX(6deg)}
-                                  .item img{width:100%;height:190px;object-fit:contain}
-                                  .item div{padding:12px}.item button{width:100%;padding:10px;border:0;border-radius:10px;background:linear-gradient(90deg,#f4511e,#ffb300);color:#fff;font-weight:800;cursor:pointer}
-                                  .banner{width:100%;max-width:1000px;border-radius:18px}
-                                  .btn{display:inline-block;margin-top:16px;background:linear-gradient(90deg,#f4511e,#ffb300);color:#fff;text-decoration:none;padding:14px 24px;border-radius:30px;font-weight:900}
-                                  footer{padding:24px;text-align:center;color:#ffccbc;position:relative;z-index:2}
-                                  </style></head>
-                                  <body>
-                                  <div class="marquee">
-                                    <div class="marquee-track">
-                                        <span>🥁 What do you think about EURAKILO though???</span><i>✦</i>
-                                            <span>✝️ Tell A Zayuni To Lift Up Jesus</span><i>✦</i>
-                                                <span>🎶 Once a Zayuni, Always a Zayuni</span><i>✦</i>
-                                                    <span>🏠 Home Far Away From Home</span><i>✦</i>
+/* GRID */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;max-width:900px;margin:auto}
+.item{background:#fff;color:#222;border-radius:18px;overflow:hidden;transition:.3s}
+.item:hover{transform:translateY(-8px) rotateX(6deg)}
+.item img{width:100%;height:190px;object-fit:contain}
+.item div{padding:12px}.item button{width:100%;padding:10px;border:0;border-radius:10px;background:linear-gradient(90deg,#f4511e,#ffb300);color:#fff;font-weight:800;cursor:pointer}
+.banner{width:100%;max-width:1000px;border-radius:18px}
+.btn{display:inline-block;margin-top:16px;background:linear-gradient(90deg,#f4511e,#ffb300);color:#fff;text-decoration:none;padding:14px 24px;border-radius:30px;font-weight:900}
+footer{padding:24px;text-align:center;color:#ffccbc;position:relative;z-index:2}
+/* MUSIC ENTRANCE */
+#enterScreen{
+  position:fixed;inset:0;z-index:999;
+  background:radial-gradient(circle at center,#ffb300,#f4511e 55%,#4e1000);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  text-align:center;padding:20px;transition:opacity .6s;
+}
+#enterScreen.hide{opacity:0;pointer-events:none}
+#enterBtn{
+  margin-top:22px;padding:16px 32px;border:0;border-radius:40px;
+  background:#fff;color:#d84315;font-size:18px;font-weight:900;cursor:pointer;
+  box-shadow:0 10px 30px rgba(0,0,0,.35);animation:pulse 1.4s infinite;
+}
+@keyframes pulse{50%{transform:scale(1.07)}}
+#musicBtn{
+  position:fixed;right:16px;bottom:16px;z-index:98;
+  width:56px;height:56px;border-radius:50%;border:0;cursor:pointer;
+  background:linear-gradient(135deg,#ffb300,#f4511e);color:#fff;
+  font-size:24px;box-shadow:0 8px 20px rgba(0,0,0,.4);
+}
+</style></head>
+<body>
+  <audio id="bgMusic" src="audio/eurakilo.mp3" loop preload="auto"></audio>
 
-                                                        <!-- repeat for smooth loop, don't remove -->
-                                                            <span>🥁 What do you think about EURAKILO though???</span><i>✦</i>
-                                                                <span>🎅Tell A Zayuni To Lift Up Jesus</span><i>✦</i>
-                                                                    <span>🎶 Once a Zayuni, Always a Zayuni</span><i>✦</i>
-                                                                        <span>🏠 Home Far Away From Home</span><i>✦</i>
-                                                                            <span>🎉✨ Happy New Year</span><i>✦</i>
-                                                                              </div>
-                                                                              </div>
-                                                                              <canvas id="fireworks"></canvas>
+<div id="enterScreen">
+  <div style="font-size:60px">🎶🥁</div>
+  <h1 style="font-size:34px">Happy New Year<br>Zayuni Family!</h1>
+  <p style="margin-top:10px">Once a Zayuni, Always a Zayuni</p>
+  <button id="enterBtn">▶ Tap To Enter & Play Music</button>
+</div>
 
-                                                                              <section>
-                                                                                <img class="logo" src="img/logo.jpg" alt="Zayuni Logo">
-                                                                                  <div class="newyear">Happy New Year</div>
-                                                                                    <div class="year">2027</div>
-                                                                                      <p>To all <b>Zayuni Ministry Members</b> 🎶<br>Once a Zayuni, Always a Zayuni.</p>
-                                                                                        <p class="year2">
-                                                                                            Tell A Zayuni To Lift Up Jesus!!!
-                                                                                              </p>
-                                                                                                <p class="presents"><b>ZAYUNI MINISTRY-MUSDA</b> PRESENTS:</p>
+<button id="musicBtn" title="Music on/off">⏸️</button>
+<div class="marquee">
+  <div class="marquee-track">
+    <span>🥁 What do you think about EURAKILO though???</span><i>✦</i>
+    <span>✝️ Tell A Zayuni To Lift Up Jesus</span><i>✦</i>
+    <span>🎶 Once a Zayuni, Always a Zayuni</span><i>✦</i>
+    <span>🏠 Home Far Away From Home</span><i>✦</i>
 
-                                                                                                  <div class="poster" id="poster">
-                                                                                                      <div class="eurakilo">EURA<span>K</span>ILO</div>
-                                                                                                          <div class="wave">〰〰〰</div>
-                                                                                                              <div class="launch">Album 8 Launch</div>
-                                                                                                                  <img class="group" src="img/poster.jpg" alt="Zayuni Ministry">
-                                                                                                                      <div class="details">
-                                                                                                                            <div class="date">📅 SUN 7TH<br>FEB 2027</div>
-                                                                                                                                  <div class="venue">📍 MOI UNIVERSITY<br>LT3 HALL</div>
-                                                                                                                                      </div>
-                                                                                                                                        </div>
+    <!-- repeat for smooth loop, don't remove -->
+    <span>🥁 What do you think about EURAKILO though???</span><i>✦</i>
+    <span>🎅Tell A Zayuni To Lift Up Jesus</span><i>✦</i>
+    <span>🎶 Once a Zayuni, Always a Zayuni</span><i>✦</i>
+    <span>🏠 Home Far Away From Home</span><i>✦</i>
+    <span>🎉✨ Happy New Year</span><i>✦</i>
+  </div>
+</div>
+<canvas id="fireworks"></canvas>
 
-                                                                                                                                          <h3>⏳ Countdown to Album Launch</h3>
-                                                                                                                                            <div class="countdown">
-                                                                                                                                                <div><b id="d">0</b>Days</div><div><b id="h">0</b>Hours</div>
-                                                                                                                                                    <div><b id="m">0</b>Mins</div><div><b id="s">0</b>Secs</div>
-                                                                                                                                                      </div>
-                                                                                                                                                      </section>
+<section>
+  <img class="logo" src="img/logo.jpg" alt="Zayuni Logo">
+  <div class="newyear">Happy New Year</div>
+  <div class="year">2027</div>
+  <p>To all <b>Zayuni Ministry Members</b> 🎶<br>Once a Zayuni, Always a Zayuni.</p>
+  <p class="year2">
+    Tell A Zayuni To Lift Up Jesus!!!
+  </p>
+  <p class="presents"><b>ZAYUNI MINISTRY-MUSDA</b> PRESENTS:</p>
 
-                                                                                                                                                      <section>
-                                                                                                                                                        <h2>🛍️ Coming This <span>New Year</span></h2>
-                                                                                                                                                          <p class="sub">EURAKILO Merchandise — hold to pause the carousel</p>
-                                                                                                                                                            <div class="scene"><div class="carousel" id="carousel"></div></div>
-                                                                                                                                                            </section>
+  <div class="poster" id="poster">
+    <div class="eurakilo">EURA<span>K</span>ILO</div>
+    <div class="wave">〰〰〰</div>
+    <div class="launch">Album 8 Launch</div>
+    <img class="group" src="img/poster.jpg" alt="Zayuni Ministry">
+    <div class="details">
+      <div class="date">📅 SUN 7TH<br>FEB 2027</div>
+      <div class="venue">📍 MOI UNIVERSITY<br>LT3 HALL</div>
+    </div>
+  </div>
 
-                                                                                                                                                            <section>
-                                                                                                                                                              <h2>Shop The <span>Collection</span></h2>
-                                                                                                                                                                <p class="sub">Tap Order to chat with our argent on WhatsApp</p>
-                                                                                                                                                                  <div class="grid" id="grid"></div>
-                                                                                                                                                                    <a class="btn" href="https://wa.me/ 
-                                                                                                                                                                    254 115 193793  ?text=Happy%20New%20Year%20Zayuni!%20I%20want%20EURAKILO%20merchandise" target="_blank">💬 Order on WhatsApp</a>
-                                                                                                                                                                    </section>
+  <h3>⏳ Countdown to Album Launch</h3>
+  <div class="countdown">
+    <div><b id="d">0</b>Days</div><div><b id="h">0</b>Hours</div>
+    <div><b id="m">0</b>Mins</div><div><b id="s">0</b>Secs</div>
+  </div>
+</section>
 
-                                                                                                                                                                    <section><img class="banner" src="img/banner.jpg" alt="Lift Up Jesus"></section>
-                                                                                                                                                                    <footer>Follow us @ZAYUNI MINISTRY-MUSDA<br>Music Ministry Fellowship • Home Away From Home</footer>
-                                                                                                                                                                    <div class="marquee">
-                                                                                                                                                                      <div class="marquee-track">
-                                                                                                                                                                          <span>🥁 What do you think about EURAKILO though???</span><i>✦</i>
-                                                                                                                                                                              <span>🎅Tell A Zayuni To Lift Up Jesus</span><i>✦</i>
-                                                                                                                                                                                  <span>🎶 Once a Zayuni, Always a Zayuni</span><i>✦</i>
-                                                                                                                                                                                      <span>🏠 Home Far Away From Home</span><i>✦</i>
+<section>
+  <h2>🛍️ Coming This <span>New Year</span></h2>
+  <p class="sub">EURAKILO Merchandise — hold to pause the carousel</p>
+  <div class="scene"><div class="carousel" id="carousel"></div></div>
+</section>
 
-                                                                                                                                                                                          <!-- repeat for smooth loop, don't remove -->
-                                                                                                                                                                                              <span>🥁 What do you think about EURAKILO though???</span><i>✦</i>
-                                                                                                                                                                                                  <span>✝️ Tell A Zayuni To Lift Up Jesus</span><i>✦</i>
-                                                                                                                                                                                                      <span>🎶 Once a Zayuni, Always a Zayuni</span><i>✦</i>
-                                                                                                                                                                                                          <span>🏠 Home Far Away From Home</span><i>✦</i>
-                                                                                                                                                                                                              <span>
-                                                                                                                                                                                                                    ✨🎉Happy New Year.Thank you for being part of change.
-                                                                                                                                                                                                                        </span><i>✦</i>
-                                                                                                                                                                                                                          </div>
-                                                                                                                                                                                                                          </div>
-                                                                                                                                                                                                                          <script>
-                                                                                                                                                                                                                          const merch=[
-                                                                                                                                                                                                                           ["EURAKILO Hoodie","img/hoodie.jpg","Coming Soon"],
-                                                                                                                                                                                                                            ["EURAKILO Hoodie-Black","img/hoodieB.jpg","Coming Soon"],
-                                                                                                                                                                                                                             ["EURAKILO Pens","img/pens.jpg","Green & White"],
-                                                                                                                                                                                                                              ["White Bottle","img/bottle-white.jpg","Coming Soon"],
-                                                                                                                                                                                                                               ["Black Bottle","img/bottle-black.jpg","Coming Soon"],
-                                                                                                                                                                                                                                ["EURAKILO Cap","img/cap.jpg","Coming Soon"],
-                                                                                                                                                                                                                                 ["EURAKILO Cap-Black","img/capB.jpg","On Offer"],
-                                                                                                                                                                                                                                  ["Tote Bag","img/tote.jpg","Coming Soon"],
-                                                                                                                                                                                                                                   ["Black Shirt", "img/shirtB.jpg","Polo"],
-                                                                                                                                                                                                                                    ["White Shirt", "img/shirtW.jpg","Polo"],
-                                                                                                                                                                                                                                     ["Green Shirt", "img/shirtG.jpg", "Polo"],
-                                                                                                                                                                                                                                      ["Nayaweza", "img/Nayaweza.jpg", "New Song||Zayuni Ministry-Musda (YT)"]
-                                                                                                                                                                                                                                      ];
-                                                                                                                                                                                                                                      carousel.innerHTML=merch.map(x=>`<div class="card"><img src="${x[1]}"><p>${x[0]}<br><small>${x[2]}</small></p></div>`).join('');
-                                                                                                                                                                                                                                      grid.innerHTML=merch.map(x=>`<div class="item"><img src="${x[1]}"><div><b>${x[0]}</b><p>${x[2]}</p><button onclick="order('${x[0]}')">Order Now</button></div></div>`).join('');
-                                                                                                                                                                                                                                      function order(name){open(`https://wa.me/254 115 193793?text=${encodeURIComponent('Happy New Year Zayuni! I want: '+name)}`)}
+<section>
+  <h2>Shop The <span>Collection</span></h2>
+  <p class="sub">Tap Order to chat with our argent on WhatsApp</p>
+  <div class="grid" id="grid"></div>
+  <a class="btn" href="https://wa.me/ 
+254 115 193793  ?text=Happy%20New%20Year%20Zayuni!%20I%20want%20EURAKILO%20merchandise" target="_blank">💬 Order on WhatsApp</a>
+</section>
 
-                                                                                                                                                                                                                                      // Countdown: 7 Feb 2027
-                                                                                                                                                                                                                                      setInterval(()=>{
-                                                                                                                                                                                                                                       let diff=new Date('2027-02-07T09:00:00')-new Date();
-                                                                                                                                                                                                                                        d.textContent=Math.max(0,Math.floor(diff/864e5));
-                                                                                                                                                                                                                                         h.textContent=Math.floor(diff/36e5)%24; m.textContent=Math.floor(diff/6e4)%60; s.textContent=Math.floor(diff/1e3)%60;
-                                                                                                                                                                                                                                         },1000);
+<section><img class="banner" src="img/banner.jpg" alt="Lift Up Jesus"></section>
+<footer>Follow us @ZAYUNI MINISTRY-MUSDA<br>Music Ministry Fellowship • Home Away From Home</footer>
+<div class="marquee">
+  <div class="marquee-track">
+    <span>🥁 What do you think about EURAKILO though???</span><i>✦</i>
+    <span>🎅Tell A Zayuni To Lift Up Jesus</span><i>✦</i>
+    <span>🎶 Once a Zayuni, Always a Zayuni</span><i>✦</i>
+    <span>🏠 Home Far Away From Home</span><i>✦</i>
 
-                                                                                                                                                                                                                                         // 3D tilt on poster (mouse + touch)
-                                                                                                                                                                                                                                         poster.addEventListener('pointermove',e=>{
-                                                                                                                                                                                                                                          let r=poster.getBoundingClientRect();
-                                                                                                                                                                                                                                           let x=(e.clientX-r.left)/r.width-.5, y=(e.clientY-r.top)/r.height-.5;
-                                                                                                                                                                                                                                            poster.style.transform=`rotateY(${x*16}deg) rotateX(${-y*16}deg)`;
-                                                                                                                                                                                                                                            });
-                                                                                                                                                                                                                                            poster.addEventListener('pointerleave',()=>poster.style.transform='');
+    <!-- repeat for smooth loop, don't remove -->
+    <span>🥁 What do you think about EURAKILO though???</span><i>✦</i>
+    <span>✝️ Tell A Zayuni To Lift Up Jesus</span><i>✦</i>
+    <span>🎶 Once a Zayuni, Always a Zayuni</span><i>✦</i>
+    <span>🏠 Home Far Away From Home</span><i>✦</i>
+    <span>
+      ✨🎉Happy New Year.Thank you for being part of change.
+    </span><i>✦</i>
+  </div>
+</div>
+<script>
+const merch=[
+ ["EURAKILO Hoodie","img/hoodie.jpg","Coming Soon"],
+ ["EURAKILO Hoodie-Black","img/hoodieB.jpg","Coming Soon"],
+ ["EURAKILO Pens","img/pens.jpg","Green & White"],
+ ["White Bottle","img/bottle-white.jpg","Coming Soon"],
+ ["Black Bottle","img/bottle-black.jpg","Coming Soon"],
+ ["EURAKILO Cap","img/cap.jpg","Coming Soon"],
+ ["EURAKILO Cap-Black","img/capB.jpg","On Offer"],
+ ["Tote Bag","img/tote.jpg","Coming Soon"],
+ ["Black Shirt", "img/shirtB.jpg","Polo"],
+ ["White Shirt", "img/shirtW.jpg","Polo"],
+ ["Green Shirt", "img/shirtG.jpg", "Polo"],
+ ["Nayaweza", "img/Nayaweza.jpg", "New Song||Zayuni Ministry-Musda (YT)"]
+];
+carousel.innerHTML=merch.map(x=>`<div class="card"><img src="${x[1]}"><p>${x[0]}<br><small>${x[2]}</small></p></div>`).join('');
+grid.innerHTML=merch.map(x=>`<div class="item"><img src="${x[1]}"><div><b>${x[0]}</b><p>${x[2]}</p><button onclick="order('${x[0]}')">Order Now</button></div></div>`).join('');
+function order(name){open(`https://wa.me/254 115 193793?text=${encodeURIComponent('Happy New Year Zayuni! I want: '+name)}`)}
 
-                                                                                                                                                                                                                                            // Fireworks
-                                                                                                                                                                                                                                            const c=fireworks,ctx=c.getContext('2d');let W,H,parts=[];
-                                                                                                                                                                                                                                            function resize(){W=c.width=innerWidth;H=c.height=innerHeight}resize();onresize=resize;
-                                                                                                                                                                                                                                            function boom(){let x=Math.random()*W,y=Math.random()*H*.45,col=`hsl(${Math.random()*50+10},100%,60%)`;
-                                                                                                                                                                                                                                             for(let i=0;i<55;i++){let a=Math.random()*Math.PI*2,v=Math.random()*4+1;
-                                                                                                                                                                                                                                              parts.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,life:70,col})}}
-                                                                                                                                                                                                                                              setInterval(boom,750);boom();
-                                                                                                                                                                                                                                              (function anim(){ctx.clearRect(0,0,W,H);
-                                                                                                                                                                                                                                               parts=parts.filter(p=>p.life>0);
-                                                                                                                                                                                                                                                parts.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.04;p.life--;
-                                                                                                                                                                                                                                                 ctx.globalAlpha=p.life/70;ctx.fillStyle=p.col;ctx.beginPath();ctx.arc(p.x,p.y,2.4,0,7);ctx.fill()});
-                                                                                                                                                                                                                                                  requestAnimationFrame(anim)})();
-                                                                                                                                                                                                                                                  </script>
-                                                                                                                                                                                                                                                  </body></html>
+// Countdown: 7 Feb 2027
+setInterval(()=>{
+ let diff=new Date('2027-02-07T09:00:00')-new Date();
+ d.textContent=Math.max(0,Math.floor(diff/864e5));
+ h.textContent=Math.floor(diff/36e5)%24; m.textContent=Math.floor(diff/6e4)%60; s.textContent=Math.floor(diff/1e3)%60;
+},1000);
+
+// 3D tilt on poster (mouse + touch)
+poster.addEventListener('pointermove',e=>{
+ let r=poster.getBoundingClientRect();
+ let x=(e.clientX-r.left)/r.width-.5, y=(e.clientY-r.top)/r.height-.5;
+ poster.style.transform=`rotateY(${x*16}deg) rotateX(${-y*16}deg)`;
+});
+poster.addEventListener('pointerleave',()=>poster.style.transform='');
+
+// Fireworks
+const c=fireworks,ctx=c.getContext('2d');let W,H,parts=[];
+function resize(){W=c.width=innerWidth;H=c.height=innerHeight}resize();onresize=resize;
+function boom(){let x=Math.random()*W,y=Math.random()*H*.45,col=`hsl(${Math.random()*50+10},100%,60%)`;
+ for(let i=0;i<55;i++){let a=Math.random()*Math.PI*2,v=Math.random()*4+1;
+ parts.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,life:70,col})}}
+setInterval(boom,750);boom();
+(function anim(){ctx.clearRect(0,0,W,H);
+ parts=parts.filter(p=>p.life>0);
+ parts.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.04;p.life--;
+ ctx.globalAlpha=p.life/70;ctx.fillStyle=p.col;ctx.beginPath();ctx.arc(p.x,p.y,2.4,0,7);ctx.fill()});
+ requestAnimationFrame(anim)})();
+ const music = document.getElementById('bgMusic');
+const enterScreen = document.getElementById('enterScreen');
+const musicBtn = document.getElementById('musicBtn');
+
+document.getElementById('enterBtn').onclick = () => {
+  music.play();
+  enterScreen.classList.add('hide');
+  musicBtn.textContent = '⏸️';
+  boom(); boom(); // fireworks on entry
+};
+
+musicBtn.onclick = () => {
+  if (music.paused) {
+    music.play();
+    musicBtn.textContent = '⏸️';
+  } else {
+    music.pause();
+    musicBtn.textContent = '▶️';
+  }
+};
+</script>
+</body></html>
